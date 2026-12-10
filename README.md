@@ -1,0 +1,56 @@
+# 🐝 NABU Asian Hornet Project
+
+[![CCDS](https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter)](https://cookiecutter-data-science.drivendata.org/)
+[![CorrelAid](https://img.shields.io/badge/CorrelAid-Project-662483)](https://correlaid.org/en/)
+[![NABU](https://img.shields.io/badge/NABU-Project-005A9C)](https://www.nabu.de/)
+[![prek](https://raw.githubusercontent.com/j178/prek/main/docs/assets/badge.svg)](https://github.com/j178/prek)
+
+A project for analyzing and visualizing the spatial distribution of Asian hornets using citizen science data.
+
+## Getting Started
+
+**Requirements**: [Git](https://git-scm.com/),  [uv](https://docs.astral.sh/uv/)
+
+```bash
+git clone https://github.com/yuanhes/nabu-hornet.git
+cd nabu-hornet
+uv sync
+uv run prek install --hook-command "uv run prek"
+```
+
+## Project Organization
+
+```
+├── LICENSE            <- Open-source license
+├── Makefile           <- Convenience commands for development and data processing.
+├── README.md          <- Project overview and development instructions.
+├── pyproject.toml     <- Python project metadata, dependencies, and tool configuration.
+├── uv.lock            <- Locked dependencies for reproducible Python environments.
+├── prek.toml          <- Git hook configuration for automated code quality checks.
+├── data
+│   ├── external       <- Data from third-party sources.
+│   ├── interim        <- Intermediate data that has been transformed.
+│   ├── processed      <- The final, cleaned and processed data.
+│   └── raw            <- Original, unmodified datasets.
+│
+├── docs               <- Project documentation and technical specifications.
+│
+├── notebooks          <- Jupyter notebooks for exploratory data analysis and prototyping.
+│
+├── references         <- Data dictionaries, manuals, and all other explanatory materials.
+│
+├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
+│   └── figures        <- Generated graphics and figures to be used in reporting
+│
+├── src
+│   └── nabu_hornet   <- Source code for use in this project.
+│       ├── __init__.py             <- Makes nabu_hornet a Python module
+│       └── config.py               <- Store useful variables and configuration
+│
+├── app                <- Dashboard application.
+│
+└── tests              <- Automated tests for the project.
+
+```
+
+--------
