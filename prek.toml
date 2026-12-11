@@ -2,10 +2,45 @@
 # See https://prek.j178.dev for more information.
 #:schema https://www.schemastore.org/prek.json
 
+# General file checks
 [[repos]]
 repo = "builtin"
 hooks = [
-    { id = "trailing-whitespace" },
-    { id = "end-of-file-fixer" },
+    { id = "trailing-whitespace", exclude = '^data/' },
+    { id = "end-of-file-fixer", exclude = '^data/' },
+    { id = "check-yaml", exclude = '^data/' },
+    { id = "check-toml", exclude = '^data/' },
+    { id = "check-json", exclude = '^data/' },
+    { id = "check-merge-conflict" },
     { id = "check-added-large-files" },
+    { id = "detect-private-key" },
 ]
+
+# Python code quality and formatting
+[[repos]]
+repo = "local"
+
+[[repos.hooks]]
+id = "ruff-check"
+name = "ruff check"
+entry = "uv run ruff check --fix"
+language = "system"
+types_or = ["python", "pyi", "jupyter"]
+exclude = '^data/'
+
+[[repos.hooks]]
+id = "ruff-format"
+name = "ruff format"
+entry = "uv run ruff format"
+language = "system"
+types_or = ["python", "pyi", "jupyter"]
+exclude = '^data/'
+
+# Spell checking
+[[repos.hooks]]
+id = "codespell"
+name = "codespell"
+entry = "uv run codespell"
+language = "system"
+types = ["text"]
+exclude = '^(data/|uv\.lock$)'
