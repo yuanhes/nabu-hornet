@@ -4,8 +4,17 @@
 [![CorrelAid](https://img.shields.io/badge/CorrelAid-Project-662483)](https://correlaid.org/en/)
 [![NABU](https://img.shields.io/badge/NABU-Project-005A9C)](https://www.nabu.de/)
 [![prek](https://raw.githubusercontent.com/j178/prek/main/docs/assets/badge.svg)](https://github.com/j178/prek)
+![Personal Workspace](https://img.shields.io/badge/Personal_Workspace-orange)
+
 
 A project for analyzing and visualizing the spatial distribution of Asian hornets using citizen science data.
+
+This repository is a personal development workspace alongside the [joint project](https://correlaid.org/veranstaltungen/lc-berlin-nabu-project/) between CorrelAid and NABU, focusing on independent experimentation and prototyping.
+
+Official project repositories:
+
+- [nabu-asian-hornet-project-research](https://github.com/CorrelAid/nabu-asian-hornet-project-research)
+- [nabu-asian-hornet-project-dashboard](https://github.com/CorrelAid/nabu-asian-hornet-project-dashboard)
 
 ## Getting Started
 
@@ -17,6 +26,12 @@ cd nabu-hornet
 uv sync
 uv run prek install --hook-command "uv run prek"
 ```
+
+## Resources
+
+- [NABU – Asian Hornet](https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/die-asiatische-hornisse-breitet-sich-aus): Species information and spread.
+- [NABU|naturgucker – Hornet Monitoring Campaign](https://nabu-naturgucker.de/meldeportal/naturbeobachtungen-melden/hornissen/): Campaign overview.
+- [NABU|naturgucker – Documentation](https://nabu-naturgucker.de/hilfe/aktionsseiten/): General documentation for citizen science campaigns.
 
 ## Project Organization
 
@@ -43,7 +58,7 @@ uv run prek install --hook-command "uv run prek"
 │   └── figures        <- Generated graphics and figures to be used in reporting
 │
 ├── src
-│   └── nabu_hornet   <- Source code for use in this project.
+│   └── nabu_hornet    <- Source code for use in this project.
 │       ├── __init__.py             <- Makes nabu_hornet a Python module
 │       └── config.py               <- Store useful variables and configuration
 │

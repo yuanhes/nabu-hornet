@@ -11,23 +11,26 @@ authors = [
 ]
 
 readme = "README.md"
+requires-python = "~=3.12.0"
 classifiers = [
     "Programming Language :: Python :: 3",
-
 ]
 dependencies = [
-    "pip",
-    "pytest",
-    "python-dotenv",
-    "ruff",
+    "python-dotenv>=1.2.4",
 ]
-requires-python = "~=3.12.0"
 
+[dependency-groups]
+dev = [
+    "codespell>=2.4.3",
+    "prek>=0.6.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
 
 [tool.ruff]
 line-length = 99
-src = ["nabu_hornet"]
-include = ["pyproject.toml", "nabu_hornet/**/*.py"]
+extend-exclude = ["data"]
+force-exclude = true
 
 [tool.ruff.lint]
 extend-select = ["I"]  # Add import sorting
@@ -36,8 +39,6 @@ extend-select = ["I"]  # Add import sorting
 known-first-party = ["nabu_hornet"]
 force-sort-within-sections = true
 
-[dependency-groups]
-dev = [
-    "prek>=0.6.1",
-    "pytest>=9.2.0",
-]
+[tool.codespell]
+context = 0
+skip = "./data, ./.git, ./.venv, ./.ruff_cache, ./.pytest_cache, uv.lock"
