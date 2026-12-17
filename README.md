@@ -68,4 +68,11 @@ uv run prek install --hook-command "uv run prek"
 
 ```
 
+## License
+
+The source code is licensed under the [MIT License](LICENSE).
+
+Third-party datasets, images, and logos are excluded from this
+license and remain subject to their respective terms of use.
+
 --------

@@ -5,6 +5,7 @@ build-backend = "flit_core.buildapi"
 [project]
 name = "nabu_hornet"
 version = "0.0.1"
+license = "MIT"
 description = "A project for analyzing and visualizing the spatial distribution of Asian hornets using citizen science data."
 authors = [
   { name = "Franz Song" },
