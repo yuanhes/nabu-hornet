@@ -33,7 +33,7 @@ id = "ruff-format"
 name = "ruff format"
 entry = "uv run ruff format"
 language = "system"
-types_or = ["python", "pyi", "jupyter"]
+types_or = ["python", "pyi", "jupyter", "markdown"]
 exclude = '^data/'
 
 # Spell checking
