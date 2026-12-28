@@ -55,7 +55,6 @@ wheels = [
 
 [[package]]
 name = "nabu-hornet"
-version = "0.0.1"
 source = { editable = "." }
 default-groups = "all"
 dependencies = [
